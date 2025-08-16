@@ -1,0 +1,94 @@
+/* Reset and Base */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: linear-gradient(to bottom right, #10001f, #1d0b29);
+  color: white;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  min-height: 100vh;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #150024;
+  padding: 1rem 2rem;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+.logo {
+  color: #b46dff;
+  font-weight: bold;
+  font-size: 1.2rem;
+}
+
+.navbar nav ul {
+  list-style: none;
+  display: flex;
+  gap: 2rem;
+}
+
+.navbar nav ul li a {
+  text-decoration: none;
+  color: white;
+  font-weight: 500;
+  padding: 0.5rem 1rem;
+  border-radius: 10px;
+  transition: 0.3s;
+}
+
+.navbar nav ul li a.active,
+.navbar nav ul li a:hover {
+  background-color: #8e42ff;
+  color: white;
+}
+
+.username {
+  color: #b46dff;
+  font-weight: bold;
+}
+
+/* Hero Section */
+.hero {
+  text-align: center;
+  margin-top: 15vh;
+}
+
+/* Animated Heading */
+.fade-in-text {
+  font-size: 4.5rem;
+  font-weight: bold;
+  opacity: 0;
+  animation: fadeInUp 3s ease forwards;
+}
+
+.fade-in-text span {
+  color: #bb65ff;
+}
+
+/* Icons below heading */
+.icons {
+  margin-top: 2rem;
+  font-size: 1.8rem;
+  display: flex;
+  justify-content: center;
+  gap: 1.5rem;
+}
+
+/* Animation Keyframes */
+@keyframes fadeInUp {
+  0% {
+    opacity: 0;
+    transform: translateY(50px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

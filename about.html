@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About | AdarshSharath</title>
+  <link rel="stylesheet" href="abstyles.css" />
+</head>
+
+<body>
+  <header>
+    <div class="navbar">
+      <div class="logo">AdarshSharath</div>
+
+      <!-- Hamburger Icon -->
+      <div class="hamburger" onclick="toggleMenu()">☰</div>
+
+      <nav id="nav-links">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a class="active" href="about.html">About</a></li>
+          <li><a href="#">Projects</a></li>
+          <li><a href="#">Highlights</a></li>
+          <li><a href="#">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="username">@its_adarsh_sharath</div>
+    </div>
+  </header>
+
+  <!-- About Section -->
+  <section class="about-section">
+    <p class="subtitle">🚀 Transforming ideas into digital experiences 🚀</p>
+
+    <div class="about-container">
+      <div class="about-content">
+        <h2 class="greeting">Hello, I'm</h2>
+        <h1 class="name">Adarsh Sharath</h1>
+
+        <!-- Profile Pic will move here on mobile -->
+        <div class="profile-pic mobile-only">
+          <img src="profile.png" alt="Adarsh Sharath">
+        </div>
+
+        <p class="description">
+          A passionate Application Software Engineering student and aspiring Front-End Developer.<br>
+          I focus on crafting visually appealing digital experiences and always strive to deliver<br>
+          the best solutions in every project I undertake.
+        </p>
+        <div class="buttons">
+          <a href="assets/resume.pdf" download class="btn download">
+            📄 Download CV
+          </a>
+          <a href="portfolio.html" class="btn view">
+            👁️ View Projects
+          </a>
+        </div>
+      </div>
+
+      <!-- Desktop Profile Pic -->
+      <div class="profile-pic desktop-only">
+        <img src="profile.png" alt="Adarsh Sharath">
+      </div>
+    </div>
+  </section>
+
+  <script>
+    function toggleMenu() {
+      document.getElementById("nav-links").classList.toggle("show");
+    }
+  </script>
+</body>
+
+</html>

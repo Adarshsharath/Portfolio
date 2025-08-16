@@ -1,0 +1,292 @@
+/* Reset and base styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(to bottom, #1a0727, #12002e);
+  color: #fff;
+  min-height: 100vh;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #150024;
+  padding: 1rem 2rem;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+  position: relative;
+}
+
+.logo {
+  color: #b46dff;
+  font-weight: bold;
+  font-size: 1.2rem;
+}
+
+.navbar nav ul {
+  list-style: none;
+  display: flex;
+  gap: 2rem;
+}
+
+.navbar nav ul li a {
+  text-decoration: none;
+  color: white;
+  font-weight: 500;
+  padding: 0.5rem 1rem;
+  border-radius: 10px;
+  transition: 0.3s;
+}
+
+.navbar nav ul li a.active,
+.navbar nav ul li a:hover {
+  background-color: #8e42ff;
+  color: white;
+}
+
+.username {
+  color: #b46dff;
+  font-weight: bold;
+}
+
+/* Hamburger menu icon */
+.hamburger {
+  display: none;
+  font-size: 1.8rem;
+  color: #b46dff;
+  cursor: pointer;
+}
+
+/* About Section */
+.about-section {
+  padding-top: 5rem;
+  padding-bottom: 3rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.subtitle {
+  text-align: center;
+  font-size: 1.1rem;
+  color: #c874ff;
+  margin-bottom: 2rem;
+}
+
+.about-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 3rem;
+  flex-wrap: wrap;
+  padding: 0 2rem;
+}
+
+.about-content {
+  flex: 1 1 400px;
+  padding: 1rem;
+  text-align: left;
+}
+
+.greeting {
+  font-size: 2.2rem;
+  color: #b96aff;
+  font-weight: 600;
+}
+
+.name {
+  font-size: 3.5rem;
+  font-weight: 700;
+  margin: 1rem 0;
+}
+
+.description {
+  font-size: 1.2rem;
+  line-height: 2;
+  color: #cfc2ff;
+  margin-bottom: 2.5rem;
+}
+
+/* Buttons */
+.buttons {
+  display: flex;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+}
+
+.btn {
+  padding: 0.9rem 2rem;
+  font-size: 1rem;
+  font-weight: 600;
+  border: 2px solid white;
+  border-radius: 10px;
+  text-decoration: none;
+  display: inline-block;
+  transition: all 0.3s ease;
+}
+
+.download {
+  background-color: #b96aff;
+  color: white;
+  border: none;
+}
+
+.download:hover {
+  background-color: #9e50dd;
+}
+
+.view {
+  background-color: transparent;
+  color: white;
+}
+
+.view:hover {
+  background-color: #ffffff10;
+}
+
+/* Profile Picture */
+.profile-pic {
+  flex: 1 1 300px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.profile-pic img {
+  width: 400px;
+  height: 400px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 4px solid #b96aff;
+  box-shadow: 0 0 20px #b96aff;
+}
+
+.mobile-only {
+  display: none;
+}
+
+.desktop-only {
+  display: block;
+}
+
+/* Responsive Styles */
+@media (max-width: 1000px) {
+  /* Show image after h1 */
+  .mobile-only {
+    display: flex;
+    margin: 1rem 0;
+  }
+
+  .desktop-only {
+    display: none;
+  }
+
+  /* Navbar mobile adjustments */
+  .navbar {
+    flex-wrap: nowrap;
+  }
+
+  nav {
+    display: none;
+    position: absolute;
+    top: 60px;
+    right: 2rem;
+    background-color: #150024;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+    width: 200px;
+    z-index: 1000;
+  }
+
+  nav.show {
+    display: block;
+  }
+
+  nav ul {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+    padding: 0;
+  }
+
+  nav ul li a {
+    display: block;
+    padding: 0.8rem;
+    text-align: left;
+    border-radius: 0;
+  }
+
+  /* Show hamburger on mobile */
+  .hamburger {
+    display: block;
+  }
+
+  .username {
+    display: none;
+  }
+}
+@media (max-width: 534px) {
+  /* Make name + greeting smaller */
+  .greeting {
+    font-size: 1.6rem;
+  }
+
+  .name {
+    font-size: 2.2rem;
+    margin: 0.6rem 0;
+  }
+
+  /* Smaller description text */
+  .description {
+    font-size: 1rem;
+    line-height: 1.6;
+  }
+
+  /* Adjust profile picture size */
+  .profile-pic img {
+    width: 250px;
+    height: 250px;
+  }
+
+  /* Navbar spacing for very small screens */
+  .navbar {
+    padding: 0.8rem 1rem;
+  }
+
+  /* Keep hamburger small and compact */
+  .hamburger {
+    font-size: 1.6rem;
+  }
+
+  /* Reduce menu width */
+  nav {
+    width: 160px;
+    right: 1rem;
+    top: 50px;
+  }
+
+  nav ul li a {
+    padding: 0.6rem 0.8rem;
+    font-size: 0.9rem;
+  }
+
+  /* Buttons wrap neatly */
+  .buttons {
+    flex-direction: column;
+    gap: 0.8rem;
+    align-items: stretch;
+  }
+
+  .btn {
+    width: 100%;
+    text-align: center;
+    font-size: 0.9rem;
+    padding: 0.7rem 1rem;
+  }
+}
